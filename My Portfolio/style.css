@@ -1,0 +1,101 @@
+:root {
+  --accent: #d3e97a;
+  --black: #0a0a0a;
+  --light-gray: #c7c7c7;
+  --dark-gray: #484848;
+  --white: #ffffff;
+  --gray: #1a1a1a
+}
+
+body {
+  background-color: #0a0a0a;
+  font-family: 'Manrope';
+  color: #c7c7c7;
+}
+h1, h2, h3, h4 {
+  font-family: 'Bebas Neue';
+  color: #ffffff;
+  letter-spacing: 2px;
+}
+h5 {
+  color: #ffffff;   
+}
+.navbar {
+  background-color: #1a1a1a;
+}
+.navbar a {
+  color: #ffffff !important;
+}
+.navbar a:hover {
+  color: #d3e97a !important;
+}
+.home {
+  padding: 120px 0;
+}
+.card {
+  background-color: #111;
+  border: 1px solid #484848;
+  color: #c7c7c7;
+}
+.footer {
+  border-top: 1px solid #484848;
+  padding: 40px 0;
+}
+.btn-accent,
+.btn {
+  background-color: #d3e97a;
+  color: #0a0a0a;
+  border: 15px;
+  border-radius: 50px;
+}
+.btn:hover {
+  background-color: #c4da65;
+  color: #0a0a0a;
+}
+.form-dark {
+  background-color: #1a1a1a;
+  color: #c7c7c7;
+  border: 1px solid #484848;
+}
+.form-dark::placeholder {
+  color: #c7c7c7;
+  opacity: 0.7;
+}
+.form-dark:focus {
+  background-color: #0a0a0a;
+  color: #c7c7c7;
+  border-color: #d3e97a;
+  box-shadow: none;
+}
+.logo {
+  background-color: #484848 !important;
+  color: #d3e97a !important;
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  justify-content: center;
+  display: inline-flex;
+  padding: 0;
+  margin: 0;
+  align-items: center;
+}
+hr {
+  border: none;
+  border-top: 2px solid #ffffff;
+  margin: 20px 0;
+  width: 100%;
+}
+.skills-wrapper {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+.skill-item {
+  padding: 10px 22px;
+  border-radius: 10px;
+  background-color: #1a1a1a;
+  color: #ffffff;
+  font-weight: 500;
+  border: 0.2px solid #c7c7c7;
+  transition: 0.3s ease;
+}
